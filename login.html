@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Sign in — Achieve</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main class="auth-page">
+    <a class="auth-brand" href="index.html">
+      <span class="auth-brand-mark" aria-hidden="true">✓</span>
+      <span>Achieve</span>
+    </a>
+
+    <section class="auth-card" aria-labelledby="auth-heading">
+      <div class="auth-heading">
+        <p class="auth-eyebrow">YOUR STUDENT SPACE</p>
+        <h1 id="auth-heading">Welcome back</h1>
+        <p class="auth-description">Sign in to continue, or use Achieve offline without an account.</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist" aria-label="Account options">
+        <button class="auth-tab active" id="sign-in-tab" type="button" role="tab" aria-selected="true" aria-controls="account-form" data-mode="signin">Sign in</button>
+        <button class="auth-tab" id="create-account-tab" type="button" role="tab" aria-selected="false" aria-controls="account-form" data-mode="signup">Create account</button>
+      </div>
+
+      <form class="auth-form" id="account-form">
+        <div class="signup-fields" id="signup-fields" hidden>
+          <label for="full-name">Name <span>(optional)</span></label>
+          <input id="full-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Your name">
+
+          <label for="roll-number">Roll number <span>(optional)</span></label>
+          <input id="roll-number" name="roll-number" type="text" autocomplete="off" maxlength="40" placeholder="Your roll number">
+        </div>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required>
+
+        <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+        <button class="primary-button" id="account-submit" type="submit">Sign in</button>
+      </form>
+
+      <div class="separator"><span>or</span></div>
+
+      <a class="offline-button" href="index.html">Continue offline <span aria-hidden="true">→</span></a>
+      <p class="offline-note">Offline tasks stay saved in this browser on this device.</p>
+      <p class="setup-note">Account sign-in needs Supabase configuration and is not connected yet.</p>
+    </section>
+
+    <p class="page-footer">A little progress, every day.</p>
+  </main>
+</body>
+</html>
