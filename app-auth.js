@@ -3,7 +3,7 @@ import { supabase } from "./supabase-client.js";
 const app = document.querySelector(".app");
 const logoutButtons = document.querySelectorAll("[data-logout]");
 const loginLinks = document.querySelectorAll(".login-link[href]");
-const storageMessage = document.querySelector(".sync-status span:nth-child(2)");
+const storageMessage = document.getElementById("storage-message");
 
 function showAuthState(session) {
   const isLoggedIn = Boolean(session);
