@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>To Do — My Day</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Task lists">
+      <a class="brand" href="#" aria-label="To Do home">
+        <span class="brand-icon" aria-hidden="true">✓</span>
+        <span>Achieve</span>
+      </a>
+
+      <nav class="smart-lists" aria-label="Smart lists">
+        <a class="list-link selected" href="#" data-view="my-day" aria-current="page"><span class="list-icon day-icon" aria-hidden="true">☼</span>My Day</a>
+        <a class="list-link" href="#" data-view="important"><span class="list-icon important-icon" aria-hidden="true">☆</span>Important</a>
+        <a class="list-link" href="#" data-view="scheduled"><span class="list-icon planned-icon" aria-hidden="true">▣</span>Scheduled</a>
+        <a class="list-link" href="#"><span class="list-icon assigned-icon" aria-hidden="true">♙</span>Assigned to me</a>
+      </nav>
+
+      <div class="lists-heading">MY LISTS</div>
+      <nav class="custom-lists" aria-label="My lists">
+        <div class="custom-list-items" id="custom-list-items"></div>
+        <button class="new-list" type="button"><span aria-hidden="true">+</span> New list</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+        <div class="sync-status" aria-live="polite"><span aria-hidden="true">▣</span><span>Saved on this device</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" type="button" aria-label="Open navigation">☰</button>
+        <span class="topbar-label">My Day</span>
+        <button class="more-button" type="button" aria-label="More options">···</button>
+      </header>
+
+      <section class="task-page" aria-labelledby="page-title">
+        <div class="page-heading">
+          <div>
+            <p class="date">Tuesday, December 22</p>
+            <h1 id="page-title">My Day</h1>
+          </div>
+          <button class="day-options" type="button" aria-label="My Day options">···</button>
+        </div>
+
+        <div class="task-list" aria-label="Tasks for today">
+          <div class="task-items" id="task-items"></div>
+          <form class="add-task" id="task-form">
+            <span class="add-icon" aria-hidden="true">+</span>
+            <label class="sr-only" for="task-input">Add a task</label>
+            <input id="task-input" name="task" type="text" maxlength="120" placeholder="Add a task" autocomplete="off" required>
+            <button class="add-submit" type="submit">Add</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <dialog class="new-list-dialog" id="new-list-dialog" aria-labelledby="new-list-heading">
+      <form id="new-list-form">
+        <h2 id="new-list-heading">Create a list</h2>
+        <label for="new-list-name">List name</label>
+        <input id="new-list-name" name="list-name" type="text" maxlength="40" required>
+        <p class="new-list-error" id="new-list-error" aria-live="polite"></p>
+        <div class="dialog-actions">
+          <button class="cancel-button" type="button" data-dialog-close>Cancel</button>
+          <button class="create-button" type="submit">Create list</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog class="new-list-dialog" id="delete-list-dialog" aria-labelledby="delete-list-heading">
+      <form id="delete-list-form">
+        <h2 id="delete-list-heading">Delete list?</h2>
+        <p class="delete-list-message" id="delete-list-message"></p>
+        <div class="dialog-actions">
+          <button class="cancel-button" type="button" data-dialog-close>Cancel</button>
+          <button class="delete-list-confirm" type="submit">Delete list</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog class="new-list-dialog" id="schedule-dialog" aria-labelledby="schedule-heading">
+      <form id="schedule-form">
+        <h2 id="schedule-heading">Schedule task</h2>
+        <p class="schedule-task-name" id="schedule-task-name"></p>
+        <label for="schedule-date">Choose a date</label>
+        <input id="schedule-date" name="scheduled-date" type="date" required>
+        <div class="dialog-actions">
+          <button class="cancel-button" type="button" data-clear-schedule>Remove date</button>
+          <button class="cancel-button" type="button" data-dialog-close>Cancel</button>
+          <button class="create-button" type="submit">Save date</button>
+        </div>
+      </form>
+    </dialog>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
