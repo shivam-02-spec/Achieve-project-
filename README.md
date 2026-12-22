@@ -15,7 +15,7 @@ Achieve is a simple, offline-first student to-do app built with HTML, CSS, and J
 
 ## Run the app
 
-No installation or build step is needed. Use VS Code’s **Live Server** extension to open `login.html`; the Supabase JavaScript module requires an HTTP server. Open `index.html` directly for offline-only use.
+No installation or build step is needed. Use VS Code’s **Live Server** extension for login and sign-out; the Supabase JavaScript module requires an HTTP server. Open `index.html` directly for offline-only use.
 
 ## Offline storage
 
@@ -27,6 +27,7 @@ The app saves tasks, lists, and theme preferences in your browser’s `localStor
 - `style.css` — styling and responsive layout
 - `app.js` — task behavior and local storage
 - `login.html`, `login.css`, `login.js` — Supabase sign-in and create-account page with offline access
+- `supabase-client.js`, `app-auth.js` — shared Supabase client and app sign-out behavior
 
 ## Not included yet
 

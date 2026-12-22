@@ -30,6 +30,7 @@ body.dark-mode {
 }
 
 * { box-sizing: border-box; }
+*[hidden] { display: none !important; }
 
 body {
   min-width: 320px;
@@ -305,6 +306,8 @@ h1 { margin: 0; color: var(--blue); font-size: 28px; font-weight: 600; letter-sp
   white-space: nowrap;
 }
 .login-link:hover { background: var(--nav-hover); }
+.logout-link { cursor: pointer; }
+.mobile-logout { min-width: 34px; min-height: 34px; }
 .sync-status .storage-error { color: #b42318; }
 body.dark-mode .sync-status .storage-error { color: #fca5a5; }
 

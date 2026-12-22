@@ -1,9 +1,4 @@
-import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-
-const SUPABASE_URL = "https://vcxnjlcxswvvawgbhzej.supabase.co";
-const SUPABASE_KEY = "sb_publishable_9VQLsr1O-PHHFSEq7U69-Q_ClIFKw4O";
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+import { supabase } from "./supabase-client.js";
 const accountForm = document.getElementById("account-form");
 const signupFields = document.getElementById("signup-fields");
 const accountSubmit = document.getElementById("account-submit");

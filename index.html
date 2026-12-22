@@ -37,6 +37,7 @@
           <span aria-hidden="true">▣</span>
           <span>Saved on this device</span>
           <a class="login-link" href="login.html">Log in</a>
+          <button class="login-link logout-link" type="button" data-logout hidden>Log out</button>
         </div>
       </div>
     </aside>
@@ -45,7 +46,7 @@
       <header class="topbar">
         <button class="menu-button" type="button" aria-label="Open navigation">☰</button>
         <span class="topbar-label">My Day</span>
-        <button class="more-button" type="button" aria-label="More options">···</button>
+        <button class="more-button mobile-logout" type="button" aria-label="Log out" title="Log out" data-logout hidden>↪</button>
       </header>
 
       <section class="task-page" aria-labelledby="page-title">
@@ -105,5 +106,6 @@
     </dialog>
   </div>
   <script src="app.js" defer></script>
+  <script type="module" src="app-auth.js"></script>
 </body>
 </html>
